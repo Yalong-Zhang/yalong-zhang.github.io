@@ -1,0 +1,27 @@
+body.color-triad{--graph-stroke:#913f3a;--graph-fill:#e2b7b4;background:#d2c9c8;color:#172134}
+.color-triad ::selection{background:#b64b45;color:#fff}
+.color-triad .site{background:#f5f5f1;border-color:#bcaeac}
+.color-triad .sidebar{background:#ecdedd;border-color:#bcaeac}
+.color-triad .portrait{border-color:#baa7a5}
+.color-triad .identity{border-color:#baa7a5}
+.color-triad .identity span{color:#756461}
+.color-triad .side-nav a:hover{color:#b64b45}
+.color-triad .section{border-color:#bcaeac}
+.color-triad .about-inner p a:hover{color:#913f3a}
+.color-triad .scholar,
+.color-triad .paper .venue,
+.color-triad .service-entry .role{color:#b64b45}
+.color-triad .papers,
+.color-triad .paper,
+.color-triad .service-entry,
+.color-triad .misc-list,
+.color-triad .misc-item{border-color:#d0c3c1}
+.color-triad .paper .venue::before,
+.color-triad .paper .authors,
+.color-triad .service-entry span,
+.color-triad .misc-type,
+.color-triad .cv-status,
+.color-triad .contact-note,
+.color-triad .footer{color:#867572}
+.color-triad .cv-placeholder{background:#ecdedd;color:#b64b45}
+@media(max-width:680px){.color-triad{background:#f5f5f1}.color-triad .sidebar{border-color:#bcaeac}}
